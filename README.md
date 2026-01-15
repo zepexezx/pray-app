@@ -1,1 +1,1 @@
-Hi! My name is zepexezx and this is my first, single handily made up for those who want to pray fast and keep their relationship with god! 
+Hi! My name is zepexezx and this is my first, single handily made RWA app for those who want to pray fast and keep their relationship with god! This app is RWA ( web ) so you will need to host it before run> 
